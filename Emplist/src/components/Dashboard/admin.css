@@ -1,0 +1,108 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    color: white;
+}
+html,
+body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-color: rgb(11, 12, 12);
+}
+.head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    padding-top: 50px;
+    padding-left: 30px;
+    padding-right: 30px;  
+}
+.fl{
+   font-size: xx-large;
+   color: white;
+}
+.nm{
+    font-size: xx-large;
+    font-weight: bold;
+}
+.btn{
+    background-color: rgb(199, 26, 26);
+    color: white;
+   padding: 12px 12px 12px 12px;
+   border: none;
+   border-radius: 5px;
+    font-size: 18px;
+    font-size: medium;
+}
+.afm{
+    display: flex;
+    align-items: start;
+    /* justify-content: space-between; */
+    gap: 400px;
+    padding: 20px 20px 20px 20px;
+    
+}
+.aob{
+    width: 50vh;
+    font-size: smaller ;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    padding: 20px 20px 20px 20px;
+    gap: 20px;
+    
+}
+.aib{
+    width: 70vh;
+    padding: 20px 20px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: smaller;
+}
+.ipp{
+    width: 90vh;
+    height: 2rem;
+    background-color: transparent;
+    border: 1px solid #ccc;
+    align-items: center;
+    border-radius: 5px;
+    padding-left: 10px;
+}
+.ipp::-webkit-calendar-picker-indicator {
+  filter: invert(0); /* ensures icon looks normal */
+  background-color: white;
+  padding: 5px;
+  border-radius: 5px;
+  height: 20px;
+  width: 20px;
+}
+.abtn{
+    width: 90vh;
+    font-size: large;
+    background-color: #10b981;
+    height: 3rem;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.abtn:hover{
+    background-color: #059669;
+    color: #ecfdf5;
+}
+textarea{
+    width: 90vh;
+    height: 30vh;
+    background-color: transparent;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 10px;
+}
+.bps{
+    background-color: #1c1c1c;
+    margin-top: 10px;
+}

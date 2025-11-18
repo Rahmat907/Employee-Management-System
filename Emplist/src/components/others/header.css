@@ -1,0 +1,25 @@
+.head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    padding-top: 50px;
+    padding-left: 30px;
+    padding-right: 30px;  
+}
+.fl{
+   font-size: xx-large;
+   color: white;
+}
+.nm{
+    font-size: xx-large;
+    font-weight: bold;
+}
+.btn{
+    background-color: rgb(199, 26, 26);
+    color: white;
+   padding: 12px 12px 12px 12px;
+   border: none;
+   border-radius: 5px;
+    font-size: 18px;
+    font-size: medium;
+}
